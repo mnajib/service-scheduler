@@ -3,7 +3,7 @@ module Main where
 import Brick
 import Brick.Widgets.Border (borderWithLabel)
 import Brick.Widgets.Center (center)
-import Graphics.Vty (Event(EvKey), Key(KChar))
+import Graphics.Vty (Event(EvKey), Key(KChar), defAttr)
 
 -- MENGIMPORT logik teras yang dikongsi
 import Jadual (ramalanBezza, ramalanMyvi, RamalanServis)
@@ -41,7 +41,7 @@ app = App { appDraw = drawUi
           , appChooseCursor = showFirstCursor
           , appHandleEvent = appEvent
           , appStartEvent = return ()
-          , appAttrMap = const attrMapDefault
+          , appAttrMap = const (attrMap defAttr [])
           }
 
 main :: IO ()

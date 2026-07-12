@@ -20,10 +20,11 @@ executable servis-tui
     other-modules:    Jadual
     build-depends:    brick >= 1.0, vty >= 5.36
     hs-source-dirs:   app/tui, src
+    ghc-options:      -threaded
 
 executable servis-gui
     import:           shared-properties
     main-is:          MainGui.hs
     other-modules:    Jadual
-    build-depends:    gi-gtk >= 3.0 && < 4.0, haskell-gi-base
+    build-depends:    gi-gtk3 >= 3.0 && < 4.0, haskell-gi-base, text
     hs-source-dirs:   app/gui, src
