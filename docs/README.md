@@ -6,7 +6,7 @@ Aplikasi ini bertujuan untuk menjana ramalan jadual servis jangka panjang bagi d
 
 Berikut adalah contoh salah satu output:
 
-```Bash
+```Term
 [2026-07-12 22:19:42] [najib@nyxora:~/src/service-scheduler]$ cabal run servis-cli
 =========================================================
    SISTEM PENJADUALAN SERVIS PINTAR (MOD CLI TRADISIONAL)
