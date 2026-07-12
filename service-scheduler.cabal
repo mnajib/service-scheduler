@@ -1,0 +1,29 @@
+cabal-version:      3.0
+name:               servis-scheduler
+version:            0.1.0.0
+build-type:         Simple
+
+common shared-properties
+    build-depends:    base >=4.15 && <5
+    default-language: Haskell2010
+    ghc-options:      -Wall
+
+executable servis-cli
+    import:           shared-properties
+    main-is:          MainCli.hs
+    other-modules:    Jadual
+    hs-source-dirs:   app/cli, src
+
+executable servis-tui
+    import:           shared-properties
+    main-is:          MainTui.hs
+    other-modules:    Jadual
+    build-depends:    brick >= 1.0, vty >= 5.36
+    hs-source-dirs:   app/tui, src
+
+executable servis-gui
+    import:           shared-properties
+    main-is:          MainGui.hs
+    other-modules:    Jadual
+    build-depends:    gi-gtk >= 3.0 && < 4.0, haskell-gi-base
+    hs-source-dirs:   app/gui, src

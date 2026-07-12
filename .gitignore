@@ -1,0 +1,17 @@
+# Cabal / Haskell build artifacts
+dist-newstyle/
+dist/
+*.o
+*.hi
+*.chi
+*.chs.h
+
+# Nix & Direnv
+.direnv/
+result
+result-*
+
+# Editor / OS files
+.DS_Store
+*~
+*.swp
