@@ -153,8 +153,8 @@ Sistem ini menggunakan nisbah perbatuan yang dioptimumkan berdasarkan rekod serv
         Unjuran Servis Mega (80k): 2030-02-04
 ```
 
-Dengan anjakan ini, aliran tunai dan pengurusan masa anda terselamat daripada pertembungan dua Servis Mega serentak!
+Dengan anjakan ini, 'aliran tunai' dan 'pengurusan masa' terselamat daripada pertembungan dua Servis Mega serentak!
 
 
-Dibangunkan dengan penuh minat terhadap Haskell & NixOS oleh Najib.
+*Dibangunkan dengan penuh minat terhadap Haskell & NixOS oleh Najib :D
 
