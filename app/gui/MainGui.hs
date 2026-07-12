@@ -47,4 +47,5 @@ main = do
     #packStart hbox btnMyvi True True 0
 
     #showAll window
+    #present window
     Gtk.main
