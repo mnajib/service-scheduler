@@ -4,6 +4,44 @@ Sistem ini merupakan sebuah aplikasi pengaturcaraan fungsian tulen (*pure functi
 
 Aplikasi ini bertujuan untuk menjana ramalan jadual servis jangka panjang bagi dua kenderaan (**Perodua Bezza 1.3 Auto** dan **Perodua Myvi 1.3 Manual**) serta menyelesaikan masalah pertembungan masa bagi "Servis Mega" (kitaran 80,000 km) secara automatik.
 
+Berikut adalah contoh salah satu output:
+
+```Bash
+[2026-07-12 22:19:42] [najib@nyxora:~/src/service-scheduler]$ cabal run servis-cli
+=========================================================
+   SISTEM PENJADUALAN SERVIS PINTAR (MOD CLI TRADISIONAL)
+=========================================================
+
+>>> JADUAL RAMALAN SERVIS: PERODUA BEZZA 1.3 AUTO
+  Tarikh      |  Perbatuan  |  Komponen Yang Perlu Ditukar
+  -------------------------------------------------------
+  2027-01-05  |  20000 KM  -->  [MinyakEnjin,AirFilter,CabinFilter]
+  2027-07-05  |  30000 KM  -->  [MinyakEnjin]
+  2028-01-05  |  40000 KM  -->  [MinyakEnjin,AirFilter,CabinFilter,MinyakGearbox,MinyakBrek]
+  2028-07-05  |  50000 KM  -->  [MinyakEnjin]
+  2029-01-05  |  60000 KM  -->  [MinyakEnjin,AirFilter,CabinFilter]
+  2029-07-05  |  70000 KM  -->  [MinyakEnjin]
+  2030-01-05  |  80000 KM  -->  [MinyakEnjin,AirFilter,CabinFilter,MinyakGearbox,MinyakBrek,Coolant,SparkPlug]
+
+---------------------------------------------------------
+
+>>> JADUAL RAMALAN SERVIS: PERODUA MYVI 1.3 MANUAL (DIANJAK +1 BULAN)
+  Tarikh      |  Perbatuan  |  Komponen Yang Perlu Ditukar
+  -------------------------------------------------------
+  2027-02-04  |  20000 KM  -->  [MinyakEnjin,AirFilter]
+  2027-08-04  |  30000 KM  -->  [MinyakEnjin]
+  2028-02-04  |  40000 KM  -->  [MinyakEnjin,AirFilter,MinyakGearbox,MinyakBrek,PowerSteeringFluid,SparkPlug,Coolant]
+  2028-08-04  |  50000 KM  -->  [MinyakEnjin]
+  2029-02-04  |  60000 KM  -->  [MinyakEnjin,AirFilter]
+  2029-08-04  |  70000 KM  -->  [MinyakEnjin]
+  2030-02-04  |  80000 KM  -->  [MinyakEnjin,AirFilter,MinyakGearbox,MinyakBrek,PowerSteeringFluid,SparkPlug,Coolant,FuelFilter]
+
+=========================================================
+ Nota: Jadual di atas dioptimumkan pada kitaran 80,000 KM.
+       Sila patuhi penanda Bulan/Tahun jika perbatuan rendah.
+=========================================================
+[2026-07-12 22:19:51] [najib@nyxora:~/src/service-scheduler]$
+```
 
 ## Ciri-Ciri Utama
 
