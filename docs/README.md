@@ -21,7 +21,7 @@ Berikut adalah contoh salah satu output:
   2028-07-05  |  50000 KM  -->  [MinyakEnjin]
   2029-01-05  |  60000 KM  -->  [MinyakEnjin,AirFilter,CabinFilter]
   2029-07-05  |  70000 KM  -->  [MinyakEnjin]
-  2030-01-05  |  80000 KM  -->  [MinyakEnjin,AirFilter,CabinFilter,MinyakGearbox,MinyakBrek,Coolant,SparkPlug]
+  2030-01-05  |  80000 KM  -->  [MinyakEnjin,AirFilter,CabinFilter,MinyakGearbox,MinyakBrek,PenapisGearbox,Coolant,SparkPlug]
 
 ---------------------------------------------------------
 
