@@ -43,7 +43,7 @@ Berikut adalah contoh salah satu output:
 [2026-07-12 22:19:51] [najib@nyxora:~/src/service-scheduler]$
 ```
 
-## Ciri-Ciri Utama
+## 1. Ciri-Ciri Utama
 
 * **Logik Fungsian Tulen:** Menggunakan senarai tak terhingga (*infinite streams*) berserta sifat *Lazy Evaluation* untuk simulasi kalendar jangka panjang.
 * **Strategi Penapisan Pintar (Pilihan B):** Menganjak garis masa servis Myvi sebanyak +1 bulan bagi mengelakkan komitmen kos Servis Mega berlaku serentak pada bulan yang sama (Januari 2030).
@@ -53,7 +53,7 @@ Berikut adalah contoh salah satu output:
   * **GUI:** Aplikasi desktop grafik asli (*native*) dipacu oleh `gi-gtk`.
 
 
-## Struktur Direktori
+## 2. Struktur Direktori
 
 Projek ini disusun mengikut prinsip *Separation of Concerns* (Pemisahan Kebimbangan):
 
@@ -73,11 +73,11 @@ Projek ini disusun mengikut prinsip *Separation of Concerns* (Pemisahan Kebimban
 ```
 
 
-## Keperluan Sistem & Pemasangan
+## 3. Keperluan Sistem & Pemasangan
 
 Projek ini dikonfigurasikan khas untuk ekosistem NixOS menggunakan Flakes untuk memastikan persekitaran pembangunan yang boleh dibiakkan semula (reproducible).
 
-### 1. Memasuki Persekitaran Pembangunan
+### 3.1. Memasuki Persekitaran Pembangunan
 
 Buka terminal di dalam direktori projek dan jalankan:
 
@@ -87,7 +87,7 @@ nix develop
 
 Arahan ini akan memuat turun GHC, Cabal, serta semua library sistem C (seperti GTK3, Cairo, dan GLib) yang diperlukan oleh GUI.
 
-### 2. Mengompil Projek
+### 3.2. Mengompil Projek
 
 Gunakan cabal untuk mengompil kesemua sasaran (targets):
 
@@ -96,11 +96,11 @@ cabal build all
 ```
 
 
-## Cara Menjalankan Aplikasi
+## 4. Cara Menjalankan Aplikasi
 
 Anda boleh memilih untuk menjalankan aplikasi mengikut mod antara muka yang anda perlukan:
 
-### Mod CLI (Command Line Interface)
+### 4.1. Mod CLI (Command Line Interface)
 
 Paparan baris demi baris yang ringkas dan pantas:
 
@@ -108,7 +108,7 @@ Paparan baris demi baris yang ringkas dan pantas:
 cabal run servis-cli
 ```
 
-### Mod TUI (Text User Interface)
+### 4.2. Mod TUI (Text User Interface)
 
 Paparan interaktif di dalam terminal. Gunakan papan kekunci untuk menukar paparan kenderaan:
 
@@ -124,7 +124,7 @@ Paparan interaktif di dalam terminal. Gunakan papan kekunci untuk menukar papara
 cabal run servis-tui
 ```
 
-### Mod GUI (Graphical User Interface)
+### 4.3. Mod GUI (Graphical User Interface)
 
 Paparan tetingkap desktop grafik asli Linux (GTK):
 
@@ -133,7 +133,7 @@ cabal run servis-gui
 ```
 
 
-## Logik Perniagaan & Kitaran Servis
+## 5. Logik Perniagaan & Kitaran Servis
 
 Sistem ini menggunakan nisbah perbatuan yang dioptimumkan berdasarkan rekod servis terakhir pada Julai 2026 (Kitaran Asas 10,000 km telah selesai):
 
