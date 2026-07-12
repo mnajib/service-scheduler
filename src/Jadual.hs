@@ -12,11 +12,12 @@ import Data.List (zipWith5)
 -- ===================================================================
 -- 1. Definisi ADT (Algebraic Data Types) & Jenis Data Ringkas
 -- ===================================================================
-data Komponen = MinyakEnjin 
-              | AirFilter 
+data Komponen = MinyakEnjin
+              | AirFilter
               | CabinFilter
-              | MinyakGearbox 
-              | MinyakBrek 
+              | MinyakGearbox
+              | PenapisGearbox
+              | MinyakBrek
               | PowerSteeringFluid
               | SparkPlug
               | Coolant
@@ -71,7 +72,7 @@ gabungBezza langkah me pu gb mg = (langkah * 10000, tugas)
     tugas = concat [ if me then [MinyakEnjin] else []
                    , if pu then [AirFilter, CabinFilter] else []
                    , if gb then [MinyakGearbox, MinyakBrek] else []
-                   , if mg then [Coolant, SparkPlug] else []
+                   , if mg then [PenapisGearbox, Coolant, SparkPlug] else []
                    ]
 
 gabungMyvi :: Int -> Bool -> Bool -> Bool -> Bool -> BarisServis
